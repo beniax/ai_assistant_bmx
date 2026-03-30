@@ -22,3 +22,7 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+
+# https://console.groq.com/docs/api-reference#chat-create
+# https://console.groq.com/keys
